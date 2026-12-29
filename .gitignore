@@ -1,0 +1,16 @@
+# Сборка
+.gradle/
+build/
+local.properties
+*.apk
+.idea/
+.kotlin/
+.DS_Store
+
+# Личные резервные копии
+backup/
+
+# Ключи
+adbkey*
+*.jks
+*.keystore
